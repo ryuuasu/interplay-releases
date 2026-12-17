@@ -12,15 +12,38 @@
 ## Скачать INTERPLAY
 
 > [!WARNING]
-> **Android 0.2.1** · Получено сообщение о блокировке APK сервисом Google Play Защита. Причина пока не подтверждена. Воздержись от установки этой версии и оставь защиту включённой.
+> **Android 0.2.1 · Предупреждение Play Защиты**
+>
+> Google Play Защита заблокировала установку INTERPLAY на одном из устройств. Апелляция отправлена, снятие блокировки пока не подтверждено. Если появится предупреждение, отмени установку и оставь защиту включённой.
+>
+> [VirusTotal показал 0 срабатываний из 59](https://www.virustotal.com/gui/file/0b2b3a4d6117bcce3019a52a3e8da7b627da888865d10b3fed2e612e4734c66e) для этого APK. Это не гарантирует безопасность и не отменяет предупреждение Google.
 
 <!-- packages:start -->
 | Платформа | Версия | Установка |
 | :-- | :-- | :-- |
 | **Windows** · x64 | 0.2.1 | [![Скачать EXE](https://img.shields.io/badge/Windows-EXE-397BEC?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.1-windows/INTERPLAY-0.2.1.exe) |
-| **Android** · телефоны и планшеты | 0.2.1 | [Предупреждение Play Защиты](https://developers.google.com/android/play-protect/warning-dev-guidance?hl=ru) |
+| **Android** · телефоны и планшеты | 0.2.1 | [![Скачать APK](https://img.shields.io/badge/Android-APK-189B83?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.1-android/INTERPLAY-0.2.1.apk) |
 | **iPhone и iPad** · arm64 | 0.2.1 | [![Скачать IPA](https://img.shields.io/badge/iOS-IPA-9164E8?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.1-ios/INTERPLAY-0.2.1.ipa) |
 <!-- packages:end -->
+
+<details>
+<summary><b>Android 0.2.1 · Скриншоты VirusTotal и SHA-256</b></summary>
+
+Проверка от 17 декабря 2026 года, 19:47 UTC. Нажми на снимок, чтобы открыть его в полном размере.
+
+| Результаты проверки | Сведения о файле |
+| :--: | :--: |
+| [![VirusTotal — 0 из 59](media/vt-report.png)](media/vt-report.png) | [![VirusTotal — размер и SHA-256 файла](media/vt-details.png)](media/vt-details.png) |
+
+**SHA-256** для `INTERPLAY-0.2.1.apk`
+
+```
+0b2b3a4d6117bcce3019a52a3e8da7b627da888865d10b3fed2e612e4734c66e
+```
+
+[Открыть актуальный отчёт VirusTotal](https://www.virustotal.com/gui/file/0b2b3a4d6117bcce3019a52a3e8da7b627da888865d10b3fed2e612e4734c66e)
+
+</details>
 
 [Все выпуски и изменения](https://github.com/ryuuasu/interplay-releases/releases) · [Сообщить об ошибке](https://github.com/ryuuasu/interplay-releases/issues/new) · [Предложить идею](https://github.com/ryuuasu/interplay-releases/issues/new?title=Идея%20%E2%80%94%20)
 
