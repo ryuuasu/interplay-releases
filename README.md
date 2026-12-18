@@ -12,17 +12,17 @@
 ## Скачать INTERPLAY
 
 > [!WARNING]
-> **Android 0.2.1 · Предупреждение Play Защиты**
+> **Android · Предупреждение Play Защиты**
 >
-> Google Play Защита заблокировала установку INTERPLAY на одном из устройств. Апелляция отправлена, снятие блокировки пока не подтверждено. Если появится предупреждение, отмени установку и оставь защиту включённой.
+> Google Play Защита заблокировала установку INTERPLAY 0.2.1 на одном из устройств. Апелляция отправлена, снятие блокировки пока не подтверждено. Если появится предупреждение, отмени установку и оставь защиту включённой.
 >
-> [VirusTotal показал 0 срабатываний из 59](https://www.virustotal.com/gui/file/0b2b3a4d6117bcce3019a52a3e8da7b627da888865d10b3fed2e612e4734c66e) для этого APK. Это не гарантирует безопасность и не отменяет предупреждение Google.
+> [VirusTotal проверил APK 0.2.2](https://www.virustotal.com/gui/file/dff678e0842ca9bf2f33833e77114901f9d898d46ff9ed39ec325904a24b872f). На момент публикации срабатываний не было (0 из 66). Это не гарантирует безопасность и не отменяет предупреждение Google.
 
 <!-- packages:start -->
 | Платформа | Версия | Установка |
 | :-- | :-- | :-- |
 | **Windows** · x64 | 0.2.2 | [![Скачать EXE](https://img.shields.io/badge/Windows-EXE-397BEC?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.2-windows/INTERPLAY-0.2.2.exe) |
-| **Android** · телефоны и планшеты | 0.2.1 | [![Скачать APK](https://img.shields.io/badge/Android-APK-189B83?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.1-android/INTERPLAY-0.2.1.apk) |
+| **Android** · телефоны и планшеты | 0.2.2 | [![Скачать APK](https://img.shields.io/badge/Android-APK-189B83?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.2-android/INTERPLAY-0.2.2.apk) |
 | **iPhone и iPad** · arm64 | 0.2.1 | [![Скачать IPA](https://img.shields.io/badge/iOS-IPA-9164E8?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.2.1-ios/INTERPLAY-0.2.1.ipa) |
 <!-- packages:end -->
 
