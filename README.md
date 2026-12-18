@@ -1,15 +1,17 @@
-![INTERPLAY • Твоя музыка. Твой стиль. Твоя волна.](media/banner.png)
+![INTERPLAY • Музыкальный плеер для Windows, Android и iOS](media/interplay.svg)
 
 <p align="center">
-  <img alt="Бета" src="https://img.shields.io/badge/INTERPLAY-BETA-9F81FF?style=flat-square&labelColor=11152C">
-  <img alt="Платформа" src="https://img.shields.io/badge/Rust-Tauri-54DEFF?style=flat-square&labelColor=11152C">
-  <a href="https://github.com/ryuuasu/interplay-releases/releases"><img alt="Всего скачиваний" src="https://img.shields.io/github/downloads/ryuuasu/interplay-releases/total?label=скачиваний&style=flat-square&color=53DDEB&labelColor=11152C"></a>
-  <a href="https://github.com/ryuuasu/interplay-releases/stargazers"><img alt="Звёзды GitHub" src="https://img.shields.io/github/stars/ryuuasu/interplay-releases?label=звёзд&style=flat-square&color=F7A8FF&labelColor=11152C"></a>
+  <a href="https://github.com/ryuuasu/interplay-releases#скачать-interplay"><b>Скачать плеер</b></a>　·　
+  <a href="https://github.com/ryuuasu/interplay"><b>Исходный код</b></a>　·　
+  <a href="https://github.com/ryuuasu/interplay/blob/main/LICENSE">GPLv3</a>　·　
+  <a href="https://github.com/ryuuasu/interplay-releases/issues/new">Сообщить об ошибке</a>
 </p>
 
 **INTERPLAY** — музыкальный плеер для Windows, Android и iOS. Включи «Мою волну», открой текст песни и следи за словами в такт музыке. В динамической теме цвета интерфейса меняются вместе с обложкой трека.
 
 ## Скачать INTERPLAY
+
+**Бета-версия** · [Все выпуски](https://github.com/ryuuasu/interplay-releases/releases)　·　[Код 0.2.2 в ZIP](https://github.com/ryuuasu/interplay/archive/refs/tags/v0.2.2.zip)
 
 <!-- packages:start -->
 | Платформа | Версия | Установка |
@@ -28,8 +30,6 @@
 **Android** · Ограничили доступ к файлам. Теперь перед установкой следующего обновления плеер сверяет сертификат APK и проверяет, что версия новее установленной.
 
 **iPhone и iPad** · Доступна версия 0.2.1. Инструкция по установке — в разделе [«Полезно знать»](#полезно-знать).
-
-[Все выпуски и изменения](https://github.com/ryuuasu/interplay-releases/releases) · [Сообщить об ошибке](https://github.com/ryuuasu/interplay-releases/issues/new) · [Предложить идею](https://github.com/ryuuasu/interplay-releases/issues/new?title=Идея%20%E2%80%94%20)
 
 ![Моя волна на компьютере и выбор темы на телефоне. Демонстрационные треки.](media/screens.png)
 
