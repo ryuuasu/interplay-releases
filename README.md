@@ -16,7 +16,7 @@
 <!-- packages:start -->
 | Платформа | Версия | Установка |
 | :-- | :-- | :-- |
-| **Windows** · x64 | 0.3.9 | [![Скачать EXE](https://img.shields.io/badge/Windows-EXE-397BEC?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.3.9-windows/INTERPLAY-0.3.9.exe) |
+| **Windows** · x64 | 0.3.10 | [![Скачать EXE](https://img.shields.io/badge/Windows-EXE-397BEC?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.3.10-windows/INTERPLAY-0.3.10.exe) |
 | **Android** · телефоны и планшеты | 0.3.9 | [![Скачать APK](https://img.shields.io/badge/Android-APK-189B83?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.3.9-android/INTERPLAY-0.3.9.apk) |
 | **iPhone и iPad** · arm64 | 0.3.0 | [![Скачать IPA](https://img.shields.io/badge/iOS-IPA-9164E8?style=for-the-badge&labelColor=151D3B)](https://github.com/ryuuasu/interplay-releases/releases/download/v0.3.0-ios/INTERPLAY-0.3.0.ipa) |
 <!-- packages:end -->
